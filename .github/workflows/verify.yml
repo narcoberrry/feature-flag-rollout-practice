@@ -1,0 +1,10 @@
+name: Verify Flags, AB Test & Canary Rollout
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: APP_ENV=production FLAG_AI_SEARCH=true npm start

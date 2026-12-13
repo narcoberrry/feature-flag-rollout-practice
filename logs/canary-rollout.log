@@ -1,0 +1,7 @@
+{"timestamp":"2026-12-13T14:08:13.793Z","stage":"1%","status":"HEALTHY_PROMOTED","err":0.01,"ms":110,"version":"v2.0.0-canary"}
+{"timestamp":"2026-12-13T14:08:13.793Z","stage":"10%","status":"HEALTHY_PROMOTED","err":0.01,"ms":110,"version":"v2.0.0-canary"}
+{"timestamp":"2026-12-13T14:08:13.793Z","stage":"50%","status":"HEALTHY_PROMOTED","err":0.01,"ms":110,"version":"v2.0.0-canary"}
+{"timestamp":"2026-12-13T14:08:13.793Z","stage":"100%","status":"HEALTHY_PROMOTED","err":0.01,"ms":110,"version":"v2.0.0-canary"}
+{"timestamp":"2026-12-13T14:08:13.793Z","stage":"1%","status":"HEALTHY_PROMOTED","err":0.01,"ms":110,"version":"v2.0.0-canary"}
+{"timestamp":"2026-12-13T14:08:13.793Z","stage":"10%","status":"HEALTHY_PROMOTED","err":0.01,"ms":110,"version":"v2.0.0-canary"}
+{"timestamp":"2026-12-13T14:08:13.793Z","stage":"50%","status":"ROLLBACK_TRIGGERED","err":0.14,"ms":620,"resetTraffic":"0%","version":"v1.9.0-stable"}

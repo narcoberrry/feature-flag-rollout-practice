@@ -1,0 +1,7 @@
+{"timestamp":"2026-12-13T14:08:13.792Z","experiment":"checkout_v2","userId":"user_101","variant":"Variant_A_Control","eventType":"exposure"}
+{"timestamp":"2026-12-13T14:08:13.792Z","experiment":"checkout_v2","userId":"user_101","variant":"Variant_A_Control","eventType":"conversion","amount":29000}
+{"timestamp":"2026-12-13T14:08:13.792Z","experiment":"checkout_v2","userId":"user_202","variant":"Variant_B_Treatment","eventType":"exposure"}
+{"timestamp":"2026-12-13T14:08:13.792Z","experiment":"checkout_v2","userId":"user_202","variant":"Variant_B_Treatment","eventType":"conversion","amount":29000}
+{"timestamp":"2026-12-13T14:08:13.792Z","experiment":"checkout_v2","userId":"user_303","variant":"Variant_A_Control","eventType":"exposure"}
+{"timestamp":"2026-12-13T14:08:13.792Z","experiment":"checkout_v2","userId":"user_303","variant":"Variant_A_Control","eventType":"conversion","amount":29000}
+{"timestamp":"2026-12-13T14:08:13.793Z","experiment":"checkout_v2","userId":"user_404","variant":"Variant_A_Control","eventType":"exposure"}
